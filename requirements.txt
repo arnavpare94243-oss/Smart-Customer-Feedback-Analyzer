@@ -1,0 +1,7 @@
+streamlit
+pandas
+plotly
+vaderSentiment
+scikit-learn
+openpyxl
+xlrd
